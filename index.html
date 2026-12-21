@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><style>html:root{background:#000}</style><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d191b">
-<link rel="icon" href="data:,"><link rel="preload" href="assets/campus-bffff83ee94e.js" as="script"><title>科创港漫游 · 湖南大学</title><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+<link rel="icon" href="data:,"><link rel="preload" href="assets/campus-d3f297056423.js" as="script"><title>科创港漫游 · 湖南大学</title><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{color-scheme:dark;--ink:#111a20;--gold:#ffd698;--glass:rgba(16,26,33,.86);--line:rgba(225,238,244,.18);--pad:clamp(14px,2.1vw,38px);--pale:#bfcdd3;font:14px/1.45 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:#f7f7f2;background:#111c22}body{margin:0;overflow:hidden;overscroll-behavior:none}button,input,textarea{font:inherit;color:inherit}button{background:none;border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;padding:0 12px;min-height:40px;cursor:pointer;transition:color .16s,background-color .16s;border-radius:9px}
 button:hover,button:focus-visible{color:var(--gold);background-color:rgba(255,255,255,.08)}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 button:disabled{opacity:.48;cursor:default}svg{width:19px;height:19px;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;fill:none;stroke:currentColor;flex-shrink:0}i{display:inline-flex;font-style:normal}
@@ -1747,7 +1747,16 @@ html.touch29{overscroll-behavior:none;-webkit-text-size-adjust:100%;touch-action
 @media(max-width:1100px){html:not(.touch29) #guide30{top:calc(var(--pad) + 45px);font-size:clamp(11px,1.65vw,15px)}}
 @media(max-width:700px){.touch29 #app #guide30{top:calc(var(--tt) + 55px);font-size:clamp(10px,1.81vw,12px)}}
 @media(prefers-reduced-motion:no-preference){#guide30:not([hidden]){animation:fade30 6.2s ease both}@keyframes fade30{0%,100%{opacity:0}6%,87%{opacity:1}}}
-</style></head>
+</style><style id="phone32-mobile-ui">
+ #shot32{position:absolute;right:47px;top:8px;width:31px;min-height:31px;padding:0;border:1px solid #ffffff25;border-radius:10px;background:#0c171cdb;color:#e7eae5}
+ #shot32:hover{color:var(--gold);border-color:var(--gold)}
+ @media(pointer:coarse){#shot32{border-radius:50%;border-color:#d0dacc53;background:#161c1dba}}
+ @media(max-height:480px) and (min-width:490px){
+  #arrival15[data-stage=map] #select15{position:fixed;left:50%;bottom:13px;transform:translateX(-50%);width:170px}
+  #arrival15[data-stage=map] #picker15 #place15 .pickRow15 #left15{position:fixed!important;left:calc(50% - 170px);bottom:14px}
+  #arrival15[data-stage=map] #picker15 #place15 .pickRow15 #right15{position:fixed!important;left:calc(50% + 134px);bottom:14px}
+ }
+ </style></head>
 <body><div id="turn29" role="status" aria-live="polite">
  <svg viewBox="0 0 96 88" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path opacity=".32" stroke-dasharray="3 5" d="M26 67V14q0-6 6-6h24q6 0 6 6v18"/>
@@ -2119,6 +2128,7 @@ function opening25(){
  <div id="position17" data-icon="pin"><span id="whereAmI17"></span></div>
  <button id="openMap" title="放大地图 M"><canvas id="mini" width="536" height="364"></canvas></button>
  <button id="menuButton" aria-label="菜单 Tab" title="菜单 Tab" data-icon="list"></button>
+ <button id="shot32" aria-label="保存截图" title="保存截图" data-icon="camera"></button>
  <button id="routeInfo" hidden></button><div role="status" id="toast" hidden></div>
  <div id="court14" hidden>
   <div id="range14"></div><div id="stats14"><strong><b id="pts14">0</b> 分</strong>　<b id="attempt14">00</b> / 10 球</div>
@@ -2237,4 +2247,4 @@ function opening25(){
  </footer>
 </main></div></div>
 
-<script src="assets/campus-bffff83ee94e.js" defer onerror="document.getElementById('progress').textContent='场景下载中断，请刷新页面重试'"></script></body></html>
+<script src="assets/campus-d3f297056423.js" defer onerror="document.getElementById('progress').textContent='场景下载中断，请刷新页面重试'"></script></body></html>
